@@ -1,8 +1,8 @@
 class Arthas < Formula
   desc "Java diagnostic tool for troubleshooting production JVMs"
   homepage "https://arthas.aliyun.com/"
-  url "https://github.com/alibaba/arthas/releases/download/arthas-all-4.3.5/arthas-bin.zip"
-  sha256 "f4ea8e4ab4bb20a9925c21780bfb91331e73968eae881fd89b855cccaad21f1c"
+  url "https://github.com/alibaba/arthas/releases/download/arthas-all-4.3.6/arthas-bin.zip"
+  sha256 "ee587dfa745e2374c6f3d96e21ce14d2b2ba3686141349075291864716f2130c"
   license "Apache-2.0"
 
   livecheck do
